@@ -1,4 +1,4 @@
-# 🇦🇺 Australian Job Market Tracker
+# Australian Job Market Tracker
 
 > Automated pipeline that scrapes job listings from Seek.com.au, stores them in SQLite, runs on a schedule, and displays trends in a dark-themed Streamlit dashboard.
 
@@ -6,7 +6,7 @@ Built as a portfolio project to demonstrate end-to-end data engineering — scra
 
 ---
 
-## 📸 Screenshots
+## Screenshots
 
 ### Dashboard
 ![Dashboard](Image/Dashboard.png)
@@ -26,7 +26,7 @@ Built as a portfolio project to demonstrate end-to-end data engineering — scra
 
 ---
 
-## ✨ Features
+## Features
 
 - Scrapes Seek.com.au by keyword and location using BeautifulSoup
 - Stores results in SQLite with automatic deduplication (no duplicate URLs ever saved)
@@ -39,7 +39,7 @@ Built as a portfolio project to demonstrate end-to-end data engineering — scra
 
 ---
 
-## 🛠 Tech Stack
+## Tech Stack
 
 | Layer | Tools |
 |---|---|
@@ -71,7 +71,7 @@ job-market-tracker/
 
 ---
 
-## 🚀 Setup
+## Setup
 
 ```bash
 git clone https://github.com/YOUR_USERNAME/job-market-tracker.git
